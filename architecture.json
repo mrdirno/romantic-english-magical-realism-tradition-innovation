@@ -1,0 +1,72 @@
+{
+  "book_id": "romantic-english-magical-realism-tradition-innovation",
+  "title": "The Gravity of a Mended Thing",
+  "tagline": "In a world of forgotten objects and hidden histories, a woman discovers that the cracks in our lives are where the deepest magic—and the most dangerous truths—begin to shine.",
+  "target_words": 68141,
+  "actual_words": 68141,
+  "status": "SEED",
+  "license": "CC0",
+  "themes": [
+    "The Memory and Soul of Objects",
+    "The Responsibility of the Broken",
+    "The Tension Between Preservation and Discovery",
+    "The Hidden Magic in the Mundane"
+  ],
+  "chapters": [
+    {
+      "ch": 1,
+      "title": "The Cup with the Hairline Crack",
+      "words": 6194
+    },
+    {
+      "ch": 2,
+      "title": "The Yearning of Empty Vessels",
+      "words": 6194
+    },
+    {
+      "ch": 3,
+      "title": "A Charm to Speak to the Earth",
+      "words": 6194
+    },
+    {
+      "ch": 4,
+      "title": "The Woolen Silence of a Sickroom",
+      "words": 6194
+    },
+    {
+      "ch": 5,
+      "title": "The Space Between Pull and Impact",
+      "words": 6194
+    },
+    {
+      "ch": 6,
+      "title": "The Gravity of a Mended Thing",
+      "words": 6194
+    },
+    {
+      "ch": 7,
+      "title": "A Bookmark in the World",
+      "words": 6194
+    },
+    {
+      "ch": 8,
+      "title": "The Decision to Mend a Truth",
+      "words": 6194
+    },
+    {
+      "ch": 9,
+      "title": "The Conscientious Light of Monday",
+      "words": 6194
+    },
+    {
+      "ch": 10,
+      "title": "The Stage After the Final Note",
+      "words": 6194
+    },
+    {
+      "ch": 11,
+      "title": "An Invitation from The Archivist",
+      "words": 6194
+    }
+  ]
+}
